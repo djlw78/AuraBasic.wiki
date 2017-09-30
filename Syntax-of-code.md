@@ -30,7 +30,7 @@ Like any language there are basic operators. These operators haven't changed muc
 * asin - Returns the angle whose sine is the specified number.
 * atan - Returns the angle whose tangent is the specified number.
 * atan2 - Returns the angle whose tangent is the quotient of two specified numbers.
-* ieeeremainder
+* ieeeremainder - Returns the remainder resulting from the division of a specified number by another specified number.
 * tan - Returns the tangent of the specified angle.
 * max - Returns the larger of two precision floating-point numbers.
 * min - Returns the smaller of two precision floating-point numbers.
