@@ -16,7 +16,7 @@ Like any language there are basic operators. These operators haven't changed muc
 * cosh - Returns the hyperbolic cosine of the specified angle.
 * exp - Returns **e** raised to the specified power.
 * pow - Returns a specified number raised to the specified power.
-* log - Returns the natural (base e****) logarithm of a specified number.
+* log - Returns the natural (base **e**) logarithm of a specified number.
 * log10 - Returns the base 10 logarithm of a specified number.
 * sin - Returns the sine of the specified angle.
 * sinh - Returns the hyperbolic sine of the specified angle.
