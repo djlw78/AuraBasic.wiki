@@ -8,7 +8,7 @@ Like any language there are basic operators. These operators haven't changed muc
 * '='
 * '('
 * ')'
-Now because you know these operators there no math pronlem you can't do. We also give you a few basic functions demistarated in MathTest.abs but here is the list again. 
+### Now because you know these operators there no math pronlem you can't do. We also give you a few basic functions demistarated in MathTest.abs but here is the list again. 
 * str
 * num
 * abs
