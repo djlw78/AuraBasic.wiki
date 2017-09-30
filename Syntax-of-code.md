@@ -9,33 +9,34 @@ Like any language there are basic operators. These operators haven't changed muc
 * '('
 * ')'
 ### Now because you know these operators there no math pronlem you can't do. We also give you a few basic functions demistarated in MathTest.abs but here is the list again. 
-* str
-* num
-* abs
-* cos
-* cosh
-* exp
-* pow
-* log
-* log10
-* sin
-* sinh
-* sign
-* round
-* ceiling
-* floor
-* truncate
-* acos
-* asin
-* atan
-* atan2
+* str Returns the string of the number or string.
+* num - Returns the number of the number or string.
+* abs - Returns the absolute value of a precision floating-point number.
+* cos - Returns the cosine of the specified angle.
+* cosh - Returns the hyperbolic cosine of the specified angle.
+* exp - Returns **e** raised to the specified power.
+* pow - Returns a specified number raised to the specified power.
+* log - Returns the natural (base e****) logarithm of a specified number.
+* log10 - Returns the base 10 logarithm of a specified number.
+* sin - Returns the sine of the specified angle.
+* sinh - Returns the hyperbolic sine of the specified angle.
+* sign - Returns an integer that indicates the sign of a single-precision floating-point number.
+* //todo: sqrt
+* round - Rounds a double-precision floating-point value to the nearest integral value.
+* ceiling - Returns the smallest integral value that is greater than or equal to the specified double-precision floating-point number.
+* floor - Returns the largest integer less than or equal to the specified double-precision floating-point number.
+* truncate - Calculates the integral part of a specified double-precision floating-point number.
+* acos - Returns the angle whose cosine is the specified number.
+* asin - Returns the angle whose sine is the specified number.
+* atan - Returns the angle whose tangent is the specified number.
+* atan2 - Returns the angle whose tangent is the quotient of two specified numbers.
 * ieeeremainder
-* tan
-* max
-* min
-* not
-* PI
-* E
+* tan - Returns the tangent of the specified angle.
+* max - Returns the larger of two precision floating-point numbers.
+* min - Returns the smaller of two precision floating-point numbers.
+* not - Returns not the value.
+* PI - Represents the ratio of the circumference of a circle to its diameter, specified by the constant, π.
+* E - 	Represents the natural logarithmic base, specified by the constant, **e**.
 ### Very basic starter's list. 
 # Continuing Syntax
 ## Strings
