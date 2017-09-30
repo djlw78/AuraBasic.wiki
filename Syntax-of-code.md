@@ -1,13 +1,13 @@
 # AuraBasic
 Like any language there are basic operators. These operators haven't changed much but they are essential to coding. Here is a list of the most common.
-* +
-* -
-* *
-* /
-* !
-* =
-* (
-* )
+* '+'
+* '-'
+* '*'
+* '/'
+* '!'
+* '='
+* '('
+* ')'
 Now because you know these operators there no math pronlem you can't do. We also give you a few basic functions demistarated in MathTest.abs but here is the list again. 
 * str
 * num
