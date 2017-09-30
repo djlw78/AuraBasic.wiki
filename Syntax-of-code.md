@@ -9,7 +9,7 @@ Like any language there are basic operators. These operators haven't changed muc
 * '('
 * ')'
 ### Now because you know these operators there no math pronlem you can't do. We also give you a few basic functions demistarated in MathTest.abs but here is the list again. 
-* str Returns the string of the number or string.
+* str - Returns the string of the number or string.
 * num - Returns the number of the number or string.
 * abs - Returns the absolute value of a precision floating-point number.
 * cos - Returns the cosine of the specified angle.
@@ -36,7 +36,7 @@ Like any language there are basic operators. These operators haven't changed muc
 * min - Returns the smaller of two precision floating-point numbers.
 * not - Returns not the value.
 * PI - Represents the ratio of the circumference of a circle to its diameter, specified by the constant, π.
-* E - 	Represents the natural logarithmic base, specified by the constant, **e**.
+* E - Represents the natural logarithmic base, specified by the constant, **e**.
 ### Very basic starter's list. 
 # Continuing Syntax
 ## Strings
