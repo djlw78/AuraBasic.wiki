@@ -36,7 +36,7 @@ Like any language there are basic operators. These operators haven't changed muc
 * not
 * PI
 * E
-Very basic starter's list. 
+### Very basic starter's list. 
 # Continuing Syntax
 ## Strings
 Strings are concentrated like they would be in c++ or c# you would use a '+' to concentrate. Our concentrating has good flexibility so you can do thing's like this; `print "This is a good string" + anumber + 4`
